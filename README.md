@@ -4,7 +4,7 @@
   <img src="/Resources/images/Project2_Dashboard_Overview.gif" alt="Data Jobs Dashboard GIF">
 </a>
 
-> <a href="https://app.powerbi.com/links/P4E7zVqalJ?ctid=514e09fd-01d7-452b-ae50-bcd14f8007dc&pbi_source=linkShare" target="_blank">📊 View interactive dashboard here on the Power BI Service</a>
+> <a href="https://app.powerbi.com/view?r=eyJrIjoiNzgzYzkxNGItYmQ0OS00NjdhLWE3OGUtNTUzNGM1MDBjZjBlIiwidCI6IjUxNGUwOWZkLTAxZDctNDUyYi1hZTUwLWJjZDE0ZjgwMDdkYyJ9" target="_blank">📊 View interactive dashboard here on the Power BI Service</a>
 
 ## Introduction
 
