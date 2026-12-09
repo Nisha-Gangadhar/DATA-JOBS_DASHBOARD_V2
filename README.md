@@ -4,7 +4,7 @@
   <img src="/Resources/images/Project2_Dashboard_Overview.gif" alt="Data Jobs Dashboard GIF">
 </a>
 
-> <a href="https://lukeb.co/powerbi-project2" target="_blank">📊 View interactive dashboard here on the Power BI Service</a>
+> <a href="[https://lukeb.co/powerbi-project2](https://app.powerbi.com/groups/me/reports/2e531f4b-a21e-4809-860e-e8742da77449/d56c5864b01a36069bb6?experience=power-bi)" target="_blank">📊 View interactive dashboard here on the Power BI Service</a>
 
 ## Introduction
 
